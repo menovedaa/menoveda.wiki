@@ -45,10 +45,13 @@ Menopause is not an ending, but a transition into a new phase of life that offer
 **Frequently Asked Questions**
 
 1. How long does menopause usually last?
+
 Menopause itself is confirmed after 12 months without a menstrual cycle, but symptoms can begin years earlier and may continue for several years as the body adjusts.
 
 2. Is weight gain common during menopause?
+
 Yes, weight gain is common due to hormonal changes, slowed metabolism, and muscle loss, but balanced nutrition and regular physical activity can help manage it.
 
 3. Can menopause affect sleep quality?
+
 Sleep disturbances are very common during menopause and are often linked to night sweats, hormonal changes, and increased stress levels.
